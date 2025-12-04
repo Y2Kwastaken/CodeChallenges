@@ -13,6 +13,7 @@ enum class GridDirection(val yOffset: Int, val xOffset: Int, val vector: Vector)
     SOUTH_WEST(1, -1, Vector(-1, 1));
 
     companion object {
+        val ALL_DIRECTIONS = listOf(NORTH, SOUTH, EAST, WEST, NORTH_EAST, SOUTH_EAST, NORTH_WEST, SOUTH_WEST)
         val CARDINAL_DIRECTIONS = listOf(NORTH, SOUTH, EAST, WEST)
     }
 }
