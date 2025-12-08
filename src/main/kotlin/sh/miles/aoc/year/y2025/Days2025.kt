@@ -3,7 +3,7 @@ package sh.miles.aoc.year.y2025
 import sh.miles.aoc.year.Year
 
 class Days2025 : Year {
-    override val currentDay = 7
+    override val currentDay = 8
     override val days = mapOf(
         1 to Day1,
         2 to Day2,
@@ -12,5 +12,6 @@ class Days2025 : Year {
         5 to Day5,
         6 to Day6,
         7 to Day7,
+        8 to Day8,
     )
 }
