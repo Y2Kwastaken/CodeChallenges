@@ -1,6 +1,7 @@
 package sh.miles.aoc.utils.grid
 
 import sh.miles.aoc.utils.math.Vector
+import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.min
 
@@ -16,6 +17,10 @@ data class GridCoord(val x: Int, val y: Int) {
         fun min(first: GridCoord, second: GridCoord): GridCoord {
             return GridCoord(min(first.x, second.x), min(first.y, second.y))
         }
+    }
+
+    fun iarea(other: GridCoord): Long {
+        return (abs((other.x - this.x)) + 1).toLong() * (abs(other.y - this.y) + 1).toLong()
     }
 
     fun asVector(): Vector {
