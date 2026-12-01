@@ -1,5 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.2.21"
+    kotlin("jvm") version "2.5.0-RC2"
+    application
 }
 
 group = "sh.miles.aoc"
@@ -11,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    implementation("org.jgrapht:jgrapht-core:1.5.3-SNAPSHOT")
+    implementation("org.jgrapht:jgrapht-core:1.5.3")
     testImplementation(kotlin("test"))
 }
 
@@ -21,4 +22,8 @@ tasks.test {
 
 kotlin {
     jvmToolchain(21)
+}
+
+application {
+    mainClass.set("sh.miles.aoc.MainKt")
 }
